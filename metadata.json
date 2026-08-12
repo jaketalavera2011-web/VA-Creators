@@ -1,0 +1,6 @@
+{
+  "name": "VA Creators Content Ops",
+  "description": "Sistema de producción y gestión de operaciones de contenido para agencias, modelos, editoras y VAs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
